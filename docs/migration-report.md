@@ -1,0 +1,183 @@
+# DMRC Migration Report
+
+Generated from a live crawl of the DMRC sitemap on 2026-07-06T17:58:58Z.
+
+## Crawl Summary
+- Sitemap URLs: 75
+- HTML pages: 60
+- PDF assets: 14
+- Unique images: 72
+- Unique links: 217
+- External links: 22
+- Crawl failures: 1
+
+## Notable Failures
+- https://dmrc.edu.bd/admission: The read operation timed out
+
+## Route Inventory
+- https://dmrc.edu.bd/
+- https://dmrc.edu.bd/administration
+- https://dmrc.edu.bd/about-chairman
+- https://dmrc.edu.bd/chairman-message25
+- https://dmrc.edu.bd/cochairman-message
+- https://dmrc.edu.bd/principal-message
+- https://dmrc.edu.bd/vice-principal-message-morning-shift
+- https://dmrc.edu.bd/vice-principal-message-day-shift
+- https://dmrc.edu.bd/governing-body
+- https://dmrc.edu.bd/administrative-information
+- https://dmrc.edu.bd/officers-and-staff
+- https://dmrc.edu.bd/college
+- https://dmrc.edu.bd/about-college
+- https://dmrc.edu.bd/why-study-at-dmrc
+- https://dmrc.edu.bd/at-a-glance
+- https://dmrc.edu.bd/campus-tour
+- https://dmrc.edu.bd/academic49
+- https://dmrc.edu.bd/teacher-information
+- https://dmrc.edu.bd/exam
+- https://dmrc.edu.bd/rules-and-regulation17
+- https://dmrc.edu.bd/academic-calendar
+- https://dmrc.edu.bd/student-uniform
+- https://dmrc.edu.bd/rover-scout
+- https://dmrc.edu.bd/dmrc-club
+- https://dmrc.edu.bd/facilities
+- https://dmrc.edu.bd/library
+- https://dmrc.edu.bd/lab
+- https://dmrc.edu.bd/scholarship
+- https://dmrc.edu.bd/transport
+- https://dmrc.edu.bd/online-class
+- https://dmrc.edu.bd/download/list
+- https://dmrc.edu.bd/blog/list
+- https://dmrc.edu.bd/admission
+- https://dmrc.edu.bd/course
+- https://dmrc.edu.bd/transper-procedure
+- https://dmrc.edu.bd/prospectus-english-version
+- https://dmrc.edu.bd/prospectus-bangla-version
+- https://dmrc.edu.bd/fee-payment-procedure
+- https://dmrc.edu.bd/result
+- https://dmrc.edu.bd/hsc-board-result
+- https://dmrc.edu.bd/academic-result
+- https://dmrc.edu.bd/gallery
+- https://dmrc.edu.bd/photo-gallery
+- https://dmrc.edu.bd/video-gallery
+- https://dmrc.edu.bd/notice
+- https://dmrc.edu.bd/contact-us
+- https://dmrc.edu.bd/notice_details?id=ODk=
+- https://dmrc.edu.bd/notice_details?id=ODg=
+- https://dmrc.edu.bd/notice_details?id=ODc=
+- https://dmrc.edu.bd/notice_details?id=ODY=
+- https://dmrc.edu.bd/notice_details?id=ODU=
+- https://dmrc.edu.bd/notice_details?id=ODM=
+- https://dmrc.edu.bd/notice_details?id=ODE=
+- https://dmrc.edu.bd/notice_details?id=Nzk=
+- https://dmrc.edu.bd/notice_details?id=Nzg=
+- https://dmrc.edu.bd/notice_details?id=NzU=
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/prospectus/Prospectus-BV.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/6975e298352ac6387.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/696798d732ee12761.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/6967944f5d2d89267.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/696793980d2f61776.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68f0726c762ef1886.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68ce83ece49b94624.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68b9628a1a0401439.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68b6d2e7a66882828.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68b1116af108f6728.pdf
+- https://dmrc.edu.bd/notice_details?id=NzM=
+- https://dmrc.edu.bd/notice_details?id=NzI=
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/688e12f7781e97191.pdf
+- https://dmrc.edu.bd/notice_details?id=NzE=
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68820fbfd8dda5784.pdf
+- https://dmrc.edu.bd/notice_details?id=Njg=
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/684d574a5fcf94163.pdf
+- https://dmrc.edu.bd/notice_details?id=Njc=
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/684d528951c796788.pdf
+
+## Assets
+### PDFs
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/prospectus/Prospectus-BV.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/6975e298352ac6387.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/696798d732ee12761.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/6967944f5d2d89267.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/696793980d2f61776.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68f0726c762ef1886.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68ce83ece49b94624.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68b9628a1a0401439.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68b6d2e7a66882828.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68b1116af108f6728.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/688e12f7781e97191.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/68820fbfd8dda5784.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/684d574a5fcf94163.pdf
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/684d528951c796788.pdf
+
+### Images
+- https://dmrc.edu.bd/admin/uploads/arch/website/ckimage/27f6bc4b.jpg
+- https://dmrc.edu.bd/admin/uploads/arch/website/ckimage/337acc8f.jpg
+- https://dmrc.edu.bd/admin/uploads/arch/website/ckimage/34abd47b.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/header.svg
+- https://dmrc.edu.bd/admin/uploads/dmrc/logo.svg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/app-photo.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/103b1da6.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/1155fe0e.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/12750060.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/1312e0e2.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/14c21fa7.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/1567d5c9.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/183c8b49.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/20401975.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/21fe007e.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/2290e181.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/23133eb3.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/24b9a011.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/2559e399.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/26f0ec4f.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/2853d361.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/293e0871.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/30eb3e2c.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/31e5094d.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/ckimage/9750c5a.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/dmrc-club/dmrc-dc-logo-club-page.png
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/dmrc-club/dmrc-lc-logo.png
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/dmrc-club/dmrc-sc-logo.png
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/dmrc-hsc-result.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/dmrc_download_app.svg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/689b06470fef42805.jpeg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/notice/6972e696c30b65856.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/assistant-accountant-1.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/assistant-accountant-2.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/assistant-accountant-3.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/assistant-accountant-4.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/assistant-accountant-5.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/assistant-accountant-6.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/assistant-accountant-7.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/chief-accounts-officer.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/computer-operator.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/it-officer.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/nayem-mukti.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/senior-computer-operator.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/officer-staff/staff.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/rover-scouts.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6794cb308728e2498.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6794cb9a79d319367.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6794cbbbbab8d3047.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6794cd23ad5e88479.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/687880b88585d9747.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6878b67e7ccbe3449.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6878b69955e0f7586.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6878b6ab93a435909.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/6878c65a1278a5179.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/68ca70ec828234675.png
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/68ca73fd5ecf51689.png
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/68ca75373bbca5344.png
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/section/68f0b04965abf2817.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/61f4c2ff652a79708.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/61f4c30d7be555778.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/61f4c3277b5a25068.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/6696ac147bd395892.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/6696ac237d9d61995.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/biology.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/chemistry.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/ict-lab.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/library-banner.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/slider/physics-lab.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/student-uniform/dmrc_student_uniform_ds.jpg
+- https://dmrc.edu.bd/admin/uploads/dmrc/website/student-uniform/dmrc_student_uniform_ms.jpg
+- https://dmrc.edu.bd/assets/images/witty-logo.svg
